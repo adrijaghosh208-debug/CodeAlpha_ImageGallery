@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1 class="title">Responsive Image Gallery</h1>
+
+  <!-- Dark Mode Toggle -->
+  <button id="darkModeToggle" onclick="toggleDarkMode()">
+    🌙 Dark Mode
+  </button>
+
+  <!-- Filter Buttons -->
+  <div class="filters">
+    <button onclick="filterImages('all', event)" class="active">All</button>
+    <button onclick="filterImages('nature', event)">Nature</button>
+    <button onclick="filterImages('city', event)">City</button>
+    <button onclick="filterImages('animals', event)">Animals</button>
+  </div>
+
+  <!-- Gallery -->
+  <div class="gallery">
+    <!-- Nature -->
+    <img src="https://picsum.photos/id/1015/600/400" class="nature" onclick="openLightbox(0)">
+    <img src="https://picsum.photos/id/1016/600/400" class="nature" onclick="openLightbox(1)">
+    <img src="https://picsum.photos/id/1020/600/400" class="nature" onclick="openLightbox(2)">
+    <img src="https://picsum.photos/id/1036/600/400" class="nature" onclick="openLightbox(3)">
+
+    <!-- Animals -->
+    <img src="https://picsum.photos/id/1024/600/400" class="animals" onclick="openLightbox(4)">
+    <img src="https://picsum.photos/id/1025/600/400" class="animals" onclick="openLightbox(5)">
+    <img src="https://picsum.photos/id/1062/600/400" class="animals" onclick="openLightbox(6)">
+    <img src="https://picsum.photos/id/1074/600/400" class="animals" onclick="openLightbox(7)">
+
+    <!-- City -->
+    <img src="https://picsum.photos/id/1011/600/400" class="city" onclick="openLightbox(8)">
+    <img src="https://picsum.photos/id/1012/600/400" class="city" onclick="openLightbox(9)">
+    <img src="https://picsum.photos/id/1031/600/400" class="city" onclick="openLightbox(10)">
+    <img src="https://picsum.photos/id/1043/600/400" class="city" onclick="openLightbox(11)">
+  </div>
+
+  <!-- Lightbox -->
+  <div id="lightbox">
+    <span class="close" onclick="closeLightbox()">×</span>
+    <button class="prev" onclick="changeImage(-1)">❮</button>
+    <img id="lightbox-img">
+    <button class="next" onclick="changeImage(1)">❯</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
